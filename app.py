@@ -80,7 +80,7 @@ def main():
                                     folderless_lists_data = get_folderless_lists(api_token, space['id'])
                                 if folderless_lists_data and "lists" in folderless_lists_data:
                                     for list_obj in folderless_lists_data["lists"]:
-                                        if st.button(f"📄 {list_obj['name']} (Folderless)", key=f"list_{list_obj['id']}"):
+                                        if st.button(f"📄 {list_obj['name']}", key=f"list_{list_obj['id']}"):
                                             st.session_state.view_type = 'list'
                                             st.session_state.view_id = list_obj['id']
                                             st.session_state.view_name = list_obj['name']
